@@ -161,8 +161,8 @@
     </dependency>
     <dependency>
       <groupId>org.jboss.weld</groupId>
-      <artifactId>weld-junit5</artifactId>
-      <version>5.0.3.Final</version>
+      <artifactId>weld-junit-jupiter</artifactId>
+      <version>6.0.0.Final</version>
       <scope>test</scope>
     </dependency>
 
